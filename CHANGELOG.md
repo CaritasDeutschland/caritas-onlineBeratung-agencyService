@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.17.1](https://github.com/CaritasDeutschland/caritas-onlineBeratung-agencyService/compare/v1.17.0...v1.17.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* CARITAS-1062 ([0b01cc1](https://github.com/CaritasDeutschland/caritas-onlineBeratung-agencyService/commit/0b01cc12356ee6a526702e5e2303cd4baf940ee1))
+
 ## [1.17.0](https://github.com/CaritasDeutschland/caritas-onlineBeratung-agencyService/compare/v1.16.1...v1.17.0) (2026-08-10)
 
 
